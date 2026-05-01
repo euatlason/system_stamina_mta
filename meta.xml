@@ -1,5 +1,5 @@
 <meta>
-    <info author="Atlas" version="1.0" name="Sistema Stamina"/>
+    <info author="Medley" version="1.0" name="Sistema Stamina"/>
 
     <script cache = 'false' type = 'client' src = 'source/client/*.lua' />
     <script cache = 'false' type = 'server' src = 'source/server/*.lua' />
